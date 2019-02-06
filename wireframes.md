@@ -1,3 +1,6 @@
 # Wireframes
-## Home
+## ROUTE: /
 ![home](https://raw.githubusercontent.com/mateo-navarrete/personal_project/master/docs/wireframes/home.png)
+
+## ROUTE: /users/:id
+![userProfile](https://github.com/mateo-navarrete/personal_project/blob/master/docs/wireframes/userProfile.png)
