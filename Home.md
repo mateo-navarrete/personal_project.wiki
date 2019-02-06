@@ -40,9 +40,9 @@ _TODO_
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
-__Objective__: Have a Seeded Database with working routes
--[ ] SQL/Postgres 
--[ ] Node/Express 
+__Objective__: Have a Seeded Database with working routes  
+- [ ] SQL/Postgres  
+- [ ] Node/Express  
 
 _TODO_
 - [ ] Phase #
