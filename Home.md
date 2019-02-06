@@ -19,7 +19,11 @@ _TODO_
 [api-endpoints]: api-endpoints.md
 [schema]: schema.md
 
-## Implementation Timeline
+## Implementation Timeframe
+### Phase 1: Setup (1 day)
+  **Objective**: Have a functioning app with a styled splash page
+  * SQL/Postgres 
+
 _TODO_
 - [ ] Phase #
 - [ ] Objective
