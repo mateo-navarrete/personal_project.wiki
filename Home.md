@@ -51,3 +51,4 @@ _TODO_
 ### Bonus Features:
 - [ ] New Moderator account, login, and Moderator-demo login
 - [ ] LoggedIn Moderator able to edit content directly on the site
+- [ ] LoggedIn Users can add or reply to a comment or a question to any chapter or lesson
