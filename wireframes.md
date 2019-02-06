@@ -7,3 +7,6 @@
 
 ## ROUTE: /units/:id/skills
 ![unitSkills](https://github.com/mateo-navarrete/personal_project/blob/master/docs/wireframes/unitSkills.png)
+
+## ROUTE: /units/:id/skills/:id/quests
+![skillQuests](https://github.com/mateo-navarrete/personal_project/blob/master/docs/wireframes/skillQuests.png
