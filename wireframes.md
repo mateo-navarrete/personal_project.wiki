@@ -4,3 +4,6 @@
 
 ## ROUTE: /users/:id
 ![userProfile](https://github.com/mateo-navarrete/personal_project/blob/master/docs/wireframes/userProfile.png)
+
+## ROUTE: /unit/:id/skills
+![unitSkills](https://github.com/mateo-navarrete/personal_project/blob/master/docs/wireframes/unitSkills.png)
