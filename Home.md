@@ -1,9 +1,28 @@
 # MyAppName
 
 ## Minimum Viable Product
-_TODO_  
-- [ ] Description  
-- [ ] MVP Goals
+
+MyApp is a fullstack web application inspired by [SoloLearn][sololearn].
+
+[sololearn]:https://www.sololearn.com/
+
+The end goal is to apply this flexible, easily accessible, and iterable interface structure to the [Pursuit Curriculum][pursuit] benefitting fellows and instructors alike.
+
+[pursuit]:https://github.com/joinpursuit
+
+Users follow a learning path consisting of Moderator created units organized into:  
+units -> skill trees -> quest nodes -> (chapters & lessons)
+
+### MVP Goals
+- [ ] Hosting
+- [ ] New User account, login, and User-demo login
+- [ ] Units (Javascript only for now)
+- [ ] SkillsTree (unit sections)
+- [ ] Quests (skill tree reqs)
+- [ ] Chapters (quest parts)
+- [ ] Lessons (chapter questions)
+- [ ] Visual Feedback & Progress
+- [ ] Production README
 
 ## Design Docs
 _TODO_
@@ -21,10 +40,14 @@ _TODO_
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
-  **Objective**: Have a functioning app with a styled splash page
-  * SQL/Postgres 
+__Objective__: Have a Seeded Database with working routes
+-[ ] SQL/Postgres 
+-[ ] Node/Express 
 
 _TODO_
 - [ ] Phase #
 - [ ] Objective
-- [ ] Bonus Features
+
+### Bonus Features:
+- [ ] New Moderator account, login, and Moderator-demo login
+- [ ] LoggedIn Moderator able to edit content directly on the site
