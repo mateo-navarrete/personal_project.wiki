@@ -16,7 +16,7 @@ tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
 ### MVP Goals
 - [ ] Hosting
 - [ ] New User account, login, and User-demo login
-- [ ] Units Tech Tree (Javascript only for now)
+- [ ] Tech Tree Units (Javascript only for now)
 - [ ] Skills Tree (unit sections)
 - [ ] Quests (skill tree reqs)
 - [ ] Chapters (quest parts)
