@@ -11,7 +11,7 @@ The end goal is to apply this flexible, easily accessible, and iterable interfac
 [pursuit]:https://github.com/joinpursuit
 
 Users follow a learning path consisting of Moderator created units organized into:  
-units tech tree -> skills tree -> quests nodes -> (chapters & lessons)
+tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
 
 ### MVP Goals
 - [ ] Hosting
