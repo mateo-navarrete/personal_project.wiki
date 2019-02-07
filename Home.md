@@ -32,10 +32,10 @@ _TODO_
 - [ ] [DB Schema][schema]
 - [ ] [Sample State][state] 
 
-[wireframes]: wireframes
-[components]: component-hierarchy.md
-[sample-state]: sample-state.md
-[api-endpoints]: api-endpoints.md
+[wireframes]: wireframes.md
+[components]: components.md
+[state]: state.md
+[api]: api.md
 [schema]: schema.md
 
 ## Implementation Timeframe
