@@ -52,6 +52,6 @@ _TODO_
 - [ ] New Moderator account, login, and Moderator-demo login
 - [ ] LoggedIn Moderator able to edit content directly on the site
 - [ ] LoggedIn Users can add or reply to a comment or a question to any chapter or lesson
-- [ ] Lessons (chapter questions in fill_in_the_blank (with & without wordbank)
+- [ ] Lessons (chapter questions in fill_in_the_blank text input form (with & without wordbank))
 - [ ] Earned in-app resource for purchasing hints
 - [ ] Replayable randomized challenges (via user &&|| moderator choice)
