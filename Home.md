@@ -32,11 +32,11 @@ _TODO_
 - [ ] [DB Schema][schema]
 - [ ] [Sample State][state] 
 
-[wireframes]: wireframes.md
-[components]: components.md
-[state]: state.md
-[api]: api.md
-[schema]: schema.md
+[wireframes]: wireframes
+[components]: components
+[state]: state
+[api]: api
+[schema]: schema
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
