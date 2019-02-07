@@ -27,7 +27,7 @@ tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
 ## Design Docs
 _TODO_
 - [X] [Wireframes][wireframes]
-- [ ] [Component Hierarchy][components]
+- [X] [Component Hierarchy][components]
 - [ ] [API Endpoints & Routes][api]
 - [ ] [DB Schema][schema]
 - [ ] [Sample State][state] 
