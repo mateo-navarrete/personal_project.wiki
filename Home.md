@@ -20,7 +20,7 @@ tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
 - [ ] Skills Tree (unit sections)
 - [ ] Quests (skill tree reqs)
 - [ ] Chapters (quest parts)
-- [ ] Lessons (chapter questions)
+- [ ] Lessons (chapter questions in multiple choice format)
 - [ ] Visual Feedback & Progress
 - [ ] Production README
 
@@ -52,3 +52,5 @@ _TODO_
 - [ ] New Moderator account, login, and Moderator-demo login
 - [ ] LoggedIn Moderator able to edit content directly on the site
 - [ ] LoggedIn Users can add or reply to a comment or a question to any chapter or lesson
+- [ ] Lessons (chapter questions in fill_in_the_blank (with & without wordbank)
+- [ ] Earned in-app resource for purchasing hints
