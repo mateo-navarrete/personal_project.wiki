@@ -54,3 +54,4 @@ _TODO_
 - [ ] LoggedIn Users can add or reply to a comment or a question to any chapter or lesson
 - [ ] Lessons (chapter questions in fill_in_the_blank (with & without wordbank)
 - [ ] Earned in-app resource for purchasing hints
+- [ ] Replayable randomized challenges (via user &&|| moderator choice)
