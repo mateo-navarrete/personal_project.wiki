@@ -38,7 +38,7 @@ _TODO_
 [schema]: schema
 [api]: api
 [state]: state
-[timeframe]:(https://github.com/mateo-navarrete/personal_project/wiki#implementation-timeframe)
+[timeframe]:#implementation-timeframe
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
