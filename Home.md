@@ -31,12 +31,14 @@ _TODO_
 - [X] [DB Schema][schema]
 - [X] [API Endpoints & Routes][api]
 - [X] [Sample State][state] 
+- [ ] [Implementation Timeframe][timeframe]
 
 [wireframes]: wireframes
 [components]: components
 [schema]: schema
 [api]: api
 [state]: state
+[timeframe]:(https://github.com/mateo-navarrete/personal_project/wiki#implementation-timeframe)
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
