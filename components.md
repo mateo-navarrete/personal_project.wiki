@@ -10,24 +10,26 @@
 * AuthFormContainer
   * AuthForm
 
-### /users/:id
+### /units
 * UserStatusBar
 * UnitCard 
 
-### /units/:id
+### /:unit_name/skills
 * UnitStatusBar
 * SkillCard
 
-### /units/:id/skills/:id
+### /:unit_name/:skill_name/quests
 * SkillStatusBar
 * QuestCard
 
-### /units/:id/skills/:id/quests/:id
+### /:unit_name/:skill_name/:quest_name/:chapter_name
 * QuestStatusBar
 * ProgressNodesList
   * ProgressNodeItem
 * ChapterCard
 * RoundButton
+
+### /:unit_name/:skill_name/:quest_name/:chapter_name/lesson
 * LessonCard
 * RadioGroup
   * RadioButton
