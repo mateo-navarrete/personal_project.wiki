@@ -67,17 +67,6 @@ GET /api/users/:id/units/:id/skills/quests/:id
 
 PATCH /api/users/:id/units/:id/skills/quests/:id
 => update specific usersquest of specific skill of specific unit
-
-```  
-
-### CHAPTERS:
-```
-TODO
-```  
-
-### LESSONS:
-```
-TODO
 ```  
 
 ## Routes
