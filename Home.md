@@ -28,15 +28,15 @@ tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
 _TODO_
 - [X] [Wireframes][wireframes]
 - [X] [Component Hierarchy][components]
+- [X] [DB Schema][schema]
 - [ ] [API Endpoints & Routes][api]
-- [ ] [DB Schema][schema]
 - [ ] [Sample State][state] 
 
 [wireframes]: wireframes
 [components]: components
-[state]: state
-[api]: api
 [schema]: schema
+[api]: api
+[state]: state
 
 ## Implementation Timeframe
 ### Phase 1: Setup (1 day)
