@@ -60,16 +60,27 @@ GET /api/lesson/:id - get lesson data
 POST /api/lesson/:id - post lesson completion
 ```  
 
-## Frontend Routes
+## Routes
 
-* "/" => landing
-* "/signup" => form
-* "/login" => form
-* "/search" => during search
-* "/biz/business_id" => business page
-* "/map/business_id" => map view for directions
-* "/biz_user_photos" => add photo for a business
-* "/users/:userId" => user profile
-* "/reviews/:reviewId/edit" => to edit a review"
-* "/reviews/new" => make a new review
-* "/biz/photos/new" => add a new photo
+```
+/        => landing
+/new     => form
+/login   => form
+/logout  => form
+```
+```
+/units
+=> profile & unit tech tree
+
+/:unit_name/skills
+=> skill tree 
+
+/:unit_name/:skill_name/quests
+=> quests 
+
+/:unit_name/:skill_name/:quest_name/:chapter_name
+=> quest chapter 
+
+/:unit_name/:skill_name/:quest_name/:chapter_name/lesson
+=> quest chapter lesson 
+```
