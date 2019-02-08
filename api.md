@@ -71,16 +71,20 @@ POST /api/lesson/:id - post lesson completion
 ```
 /units
 => profile & unit tech tree
-
+```
+```
 /:unit_name/skills
 => skill tree 
-
+```
+```
 /:unit_name/:skill_name/quests
 => quests 
-
+```
+```
 /:unit_name/:skill_name/:quest_name/:chapter_name
 => quest chapter 
-
+```
+```
 /:unit_name/:skill_name/:quest_name/:chapter_name/lesson
 => quest chapter lesson 
 ```
