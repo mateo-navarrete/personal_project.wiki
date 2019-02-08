@@ -2,62 +2,82 @@
 
 ### SESSION:
  ``` 
-GET /api/session  => login  
+GET /api/session
+=> login  
 
-DELETE /api/session => logout
+DELETE /api/session
+=> logout
 ```  
 
 ### USERS:
 ```
-POST /api/users => add new user 
+POST /api/users
+=> add new user 
 
-GET /api/users/:id => get user stats
+GET /api/users/:id
+=> get user 
  
-PATCH /api/users/:id => update user info 
+PATCH /api/users/:id
+=> update user  
 
-DELETE /api/users/:id => delete user 
-
-GET /api/users/:id/unit/:id/skills/:id/quests/:id
-
+DELETE /api/users/:id
+=> delete user 
 ```  
 
 ### UNITS:
 ```
-GET /api/units => get all units
+GET /api/units
+=> get all units
 
-GET /api/units/users/:id => get all user unit info
+GET /api/users/:id/units
+=> get all usersunits
 
-PATCH /api/units/:id/users/:id => update user id info
+GET /api/users/:id/units/:id
+=> get specific usersunits
+
+PATCH /api/users/:id/units/:id
+=> update specific usersunits
 ```  
 
 ### SKILLS:
 ```
-GET /api/skills => get all skills
+GET /api/units/:id/skills
+=> get all skills of specific unit
 
-GET /api/skills/users/:id => get all user skills info
+GET /api/users/:id/units/:id/skills
+=> get all usersskills of specific unit
 
+GET /api/users/:id/units/:id/skills/:id
+=> get specific usersskills of specific unit
+
+PATCH /api/users/:id/units/:id/skills/:id
+=> update specific usersskills of specific unit
 ```  
 
 ### QUESTS:
 ```
-GET /api/skills => get all skills
+GET /api/units/:id/skills/quests
+=> get all usersquests of specific skill of specific unit
 
-GET /api/skills/users/:id => get all user skills info
+GET /api/users/:id/units/:id/skills/quests
+=> get all usersquests of specific skill of specific unit
+
+GET /api/users/:id/units/:id/skills/quests/:id
+=> get specific usersquest of specific skill of specific unit
+
+PATCH /api/users/:id/units/:id/skills/quests/:id
+=> update specific usersquest of specific skill of specific unit
 
 ```  
 
 ### CHAPTERS:
 ```
-GET /api/skills => get all skills
-
-GET /api/skills/users/:id => get all user skills info
-
+TODO
 ```  
 
 ### LESSONS:
 ```
-GET /api/lesson/:id - get lesson data
-POST /api/lesson/:id - post lesson completion
+TODO
 ```  
 
 ## Routes
