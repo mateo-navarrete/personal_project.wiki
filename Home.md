@@ -29,8 +29,8 @@ _TODO_
 - [X] [Wireframes][wireframes]
 - [X] [Component Hierarchy][components]
 - [X] [DB Schema][schema]
-- [ ] [API Endpoints & Routes][api]
-- [ ] [Sample State][state] 
+- [X] [API Endpoints & Routes][api]
+- [X] [Sample State][state] 
 
 [wireframes]: wireframes
 [components]: components
