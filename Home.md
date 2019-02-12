@@ -29,7 +29,7 @@ _TODO_
 - [ ] [Component Hierarchy][components]
 - [X] [DB Schema][schema]
 - [X] [API Endpoints & Routes][api]
-- [ ] [Sample State][state] 
+- [X] [Sample State][state] 
 - [X] [Implementation Timeframe][timeframe]
 
 [wireframes]: wireframes
