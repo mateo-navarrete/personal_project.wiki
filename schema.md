@@ -1,6 +1,40 @@
 # DB Schema
-![db schema](https://github.com/mateo-navarrete/personal_project/blob/master/docs/dbschema/dbschema.png)
 
-[View Larger][view-db]
+## users
+column | data_type | details
+-|-|-
+id | integer | PRIMARY SERIAL
+users_email | string | VARCHAR NOT NULL UNIQUE
+users_name | string | VARCHAR NOT NULL UNIQUE
 
-[view-db]:https://raw.githubusercontent.com/mateo-navarrete/personal_project/master/docs/dbschema/dbschema.png
+## ideas
+column | data_type | details
+-|-|-
+id | integer | PRIMARY SERIAL
+ideas_name | string | VARCHAR NOT NULL 
+
+## thoughts
+column | data_type | details
+-|-|-
+id | integer | PRIMARY SERIAL
+thoughts_name | string | VARCHAR NOT NULL 
+thoughts_body | string | TEXT NOT NULL 
+date_modified | string | VARCHAR 
+user_id | integer | REFERENCE users(id) 
+idea_id | integer | REFERENCE ideas(id) 
+
+## tags
+column | data_type | details
+-|-|-
+id | integer | PRIMARY SERIAL
+tags_name | string | VARCHAR NOT NULL
+
+## thoughtstags
+column | data_type | details
+-|-|-
+id | integer | PRIMARY SERIAL
+tag_id | integer | REFERENCE tags(id)
+thought_id | integer | REFERENCE thoughts(id)
+
+
+
