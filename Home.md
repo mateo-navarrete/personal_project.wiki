@@ -48,10 +48,9 @@ __Objective__: Have a Seeded Database with working routes
 ### Phase 2: Account Creation (1 day)
 __Objective__: Have the ability to signup, login, logout, and use demo account  
 - [ ] authentication stuff  
-- [ ] ''  
 
 ### Phase 3: Notes: Ideas & Thoughts (2 days)
-__Objective__: Have the ability to add, edit, save, & delete ideas & thoughts  
+__Objective__: Have the ability to add, edit, save, & delete ideas & thoughts with a 280 max Char Count  
 - [ ] forms  
 - [ ] react components  
 
