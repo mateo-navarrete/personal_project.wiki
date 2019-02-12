@@ -29,7 +29,7 @@ column | data_type | details
 id | integer | PRIMARY SERIAL
 tags_name | string | VARCHAR NOT NULL
 
-## thoughtstags
+## taggedthoughts
 column | data_type | details
 -|-|-
 id | integer | PRIMARY SERIAL
