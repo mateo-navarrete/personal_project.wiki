@@ -9,11 +9,11 @@
     "12345": {
            "id": 12345,
            "ideas_name": "My first idea"
-          },
+    },
     "54321": {
            "id": 54321,
            "ideas_name": "My next idea"
-          }
+    }
   },
   "thoughts": {
     "98765": {
@@ -23,7 +23,7 @@
            "tags" : [ { "tagId" : 1 }, { "tagId" : 2 } ],
            "thoughts_name": "My thought",
            "thoughts_body": "280 max count of characters would go here."
-          },
+    },
     "87654": {
            "date_modified": "1/9/19",
            "id": 87654,
@@ -31,7 +31,7 @@
            "tags" : [ { "tagId" : 2 }, { "tagId" : 3 }, { "tagId" : 4 } ],
            "thoughts_name": "My other thought",
            "thoughts_body": "280 max count of characters would go here."
-          },
+    },
     "76543": {
            "date_modified": "2/1/19",
            "id": 76543,
@@ -39,7 +39,7 @@
            "tags" : [ { "tagId" : 1 } ],
            "thoughts_name": "My thought about this",
            "thoughts_body": "280 max count of characters would go here."
-          }
+    }
   },
   "tags" : {
     "1" : { "tags_name" : "js" },
