@@ -50,9 +50,10 @@ __Objective__: Have the ability to signup, login, logout, and use demo account
 - [ ] authentication stuff  
 
 ### Phase 3: Notes: Ideas & Thoughts (2 days)
-__Objective__: Have the ability to add, edit, save, & delete ideas & thoughts with a 280 max Char Count  
+__Objective__: Have the ability to add, edit, save, & delete ideas & thoughts  
 - [ ] forms  
 - [ ] react components  
+- [ ] 280 max char count function  
 
 ### Phase 4: Notes: Tags (1 day)
 __Objective__: Have the ability to add, edit, save, & delete tags 
