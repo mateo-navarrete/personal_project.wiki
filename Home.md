@@ -18,10 +18,9 @@ as well as:
 - [ ] New user account, login, and demo-user login
 - [ ] Add, edit, save, & delete Ideas : 💡
 - [ ] Add, edit, save, & delete Thoughts associated with Ideas : 💭
-- [ ] 280 max char count limit enhanced with visual feedback and warning prompts
+- [ ] 280 max char count limit enhanced with visual feedback and warning prompts when adding|editing Thought
 - [ ] Add, edit, save, & delete Tags associated with Thoughts and Ideas : 🏷
 - [ ] Search Ideas, Thoughts, & Tags
-- [ ] Visual Feedback & Progress of charMaxLimit when adding|editing Thought
 - [ ] Production README
 
 ## Design Docs
