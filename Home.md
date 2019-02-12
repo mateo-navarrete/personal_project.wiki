@@ -65,7 +65,8 @@ __Objective__: Have the ability to search tags, ideas, & thoughts
 - [ ] forms  
 - [ ] react components  
 
-### BONUS Phase: Rich Text Editor (3 days)
-__Objective__: enhance the user experience with a rich text editor 
+### BONUS Phase: Rich Text Editor & Twitter Integration (3 days)
+__Objective__: enhance the user experience with a rich text editor & tweet button
 - [ ] draft.js or something similar 
 - [ ] rich text editor plugins
+- [ ] share thoughts via twitter links
