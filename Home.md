@@ -27,10 +27,10 @@ as well as:
 _TODO_
 - [X] [Wireframes][wireframes]
 - [ ] [Component Hierarchy][components]
-- [ ] [DB Schema][schema]
+- [X] [DB Schema][schema]
 - [ ] [API Endpoints & Routes][api]
 - [ ] [Sample State][state] 
-- [ ] [Implementation Timeframe][timeframe]
+- [X] [Implementation Timeframe][timeframe]
 
 [wireframes]: wireframes
 [components]: components
