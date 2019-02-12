@@ -1,99 +1,101 @@
 ## API Endpoints
 
-### SESSION:
+### session:
  ``` 
 GET /api/session
-=> login  
+[ login ]   
 
 DELETE /api/session
-=> logout
+[ logout ] 
 ```  
 
-### USERS:
+### users:
 ```
 POST /api/users
-=> add new user 
+[ add new user ]
 
 GET /api/users/:id
-=> get user 
+[ get user ]
  
 PATCH /api/users/:id
-=> update user  
+[ edit user ]
 
 DELETE /api/users/:id
-=> delete user 
+[ delete user ]
 ```  
 
-### UNITS:
+### ideas:
 ```
-GET /api/units
-=> get all units
+POST /api/ideas
+[ add new idea ]
 
-GET /api/users/:id/units
-=> get all usersunits
+GET /api/ideas
+[ get ideas ]
+ 
+PATCH /api/ideas/:id
+[ edit idea ]
 
-GET /api/users/:id/units/:id
-=> get specific usersunits
-
-PATCH /api/users/:id/units/:id
-=> update specific usersunits
+DELETE /api/ideas/:id
+[ delete idea ]
 ```  
 
-### SKILLS:
+### thoughts:
 ```
-GET /api/units/:id/skills
-=> get all skills of specific unit
+POST /api/thoughts
+[ add new thought ]
 
-GET /api/users/:id/units/:id/skills
-=> get all usersskills of specific unit
+GET /api/thoughts
+[ get thoughts ]
+ 
+PATCH /api/thoughts/:id
+[ edit thought ]
 
-GET /api/users/:id/units/:id/skills/:id
-=> get specific usersskills of specific unit
-
-PATCH /api/users/:id/units/:id/skills/:id
-=> update specific usersskills of specific unit
+DELETE /api/thoughts/:id
+[ delete thought ]
 ```  
 
-### QUESTS:
+### tags:
 ```
-GET /api/units/:id/skills/quests
-=> get all usersquests of specific skill of specific unit
+POST /api/tags
+[ add new tag ]
 
-GET /api/users/:id/units/:id/skills/quests
-=> get all usersquests of specific skill of specific unit
+GET /api/tags/:id
+[ get tag ]
+ 
+PATCH /api/tags/:id
+[ edit tag ]
 
-GET /api/users/:id/units/:id/skills/quests/:id
-=> get specific usersquest of specific skill of specific unit
-
-PATCH /api/users/:id/units/:id/skills/quests/:id
-=> update specific usersquest of specific skill of specific unit
+DELETE /api/tags/:id
+[ delete tag ]
 ```  
 
 ## Routes
 
 ```
-/        => landing
-/new     => form
-/login   => form
-/logout  => form
+/        
+[ login ]
+
+/new     
+[ add new user form ] 
+
+/login   
+[ user login form ] 
+
+/logout  
+[ user logout ]
+
 ```
 ```
-/units
-=> profile & unit tech tree
+/ideas
+[ user ideas view ] 
+
+/ideas/:id
+[ user specific idea view ] 
 ```
 ```
-/:unit_name/skills
-=> skill tree 
-```
-```
-/:unit_name/:skill_name/quests
-=> quests 
-```
-```
-/:unit_name/:skill_name/:quest_name/:chapter_name
-=> quest chapter 
-```
-```
-/:unit_name/:skill_name/:quest_name/:chapter_name/lesson
-=> quest chapter lesson 
+/thoughts
+[ user thoughts view ] 
+
+/thoughts/:id
+[ user specific thought view ] 
 ```
