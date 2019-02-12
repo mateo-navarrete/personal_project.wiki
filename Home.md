@@ -25,10 +25,10 @@ as well as:
 
 ## Design Docs
 _TODO_
-- [X] [Wireframes][wireframes]
+- [ ] [Wireframes][wireframes]
 - [ ] [Component Hierarchy][components]
 - [X] [DB Schema][schema]
-- [ ] [API Endpoints & Routes][api]
+- [X] [API Endpoints & Routes][api]
 - [ ] [Sample State][state] 
 - [X] [Implementation Timeframe][timeframe]
 
