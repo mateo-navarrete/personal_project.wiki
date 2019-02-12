@@ -40,7 +40,7 @@
            "thoughts_name": "My thought about this",
            "thoughts_body": "280 max count of characters would go here."
           }
-    },
+  },
   "tags" : {
     "1" : { "tags_name" : "js" },
     "2" : { "tags_name" : "kittens" },
