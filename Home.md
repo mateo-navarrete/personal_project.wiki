@@ -2,35 +2,34 @@
 
 ## Minimum Viable Product
 
-MyApp is a fullstack web application inspired by [SoloLearn][sololearn].
+MyApp is a fullstack web application inspired by [EverNote][evernote].
 
-[sololearn]:https://www.sololearn.com/
+[evernote]:https://evernote.com/
 
-The end goal is to apply this flexible, easily accessible, and iterable interface structure to the [Pursuit Curriculum][pursuit] benefitting fellows and instructors alike.
+The end goal is to allow users to save notes with a 280 max char count in order to encourage the sharing of notes while not exceeding known character limits (namely Twitter).
 
-[pursuit]:https://github.com/joinpursuit
-
-Users follow a learning path consisting of Moderator created units organized into:  
-tech tree (units) -> skills tree -> quests nodes -> (chapters & lessons)
+Users notes are organized into:  
+💡 (ideas) -> 💭 (thoughts)
+as well as:
+ 🏷 (tags) 
 
 ### MVP Goals
 - [ ] Hosting
 - [ ] New User account, login, and User-demo login
-- [ ] Tech Tree Units (Javascript only for now)
-- [ ] Skills Tree (unit sections)
-- [ ] Quests (skill tree reqs)
-- [ ] Chapters (quest parts)
-- [ ] Lessons (chapter questions in multiple choice format)
-- [ ] Visual Feedback & Progress
+- [ ] Add, Edit, & Delete Ideas : 💡
+- [ ] Add, Edit, & Delete Thoughts associated with Ideas : 💭
+- [ ] Add, Edit, & Delete Tags associated with Thoughts and Ideas : 🏷
+- [ ] Search Ideas, Thoughts, & Tags
+- [ ] Visual Feedback & Progress of charMaxLimit when adding|editing Thought
 - [ ] Production README
 
 ## Design Docs
 _TODO_
 - [X] [Wireframes][wireframes]
-- [X] [Component Hierarchy][components]
-- [X] [DB Schema][schema]
-- [X] [API Endpoints & Routes][api]
-- [X] [Sample State][state] 
+- [ ] [Component Hierarchy][components]
+- [ ] [DB Schema][schema]
+- [ ] [API Endpoints & Routes][api]
+- [ ] [Sample State][state] 
 - [ ] [Implementation Timeframe][timeframe]
 
 [wireframes]: wireframes
@@ -46,14 +45,27 @@ __Objective__: Have a Seeded Database with working routes
 - [ ] SQL/Postgres  
 - [ ] Node/Express  
 
-_TODO_
-- [ ] Phase #
-- [ ] Objective
+### Phase 2: Account Creation (1 day)
+__Objective__: Have the ability to signup, login, logout, and use demo account  
+- [ ] authentication stuff  
+- [ ] ''  
 
-### Bonus Features:
-- [ ] New Moderator account, login, and Moderator-demo login
-- [ ] LoggedIn Moderator able to edit content directly on the site
-- [ ] LoggedIn Users can add or reply to a comment or a question to any chapter or lesson
-- [ ] Lessons (chapter questions in fill_in_the_blank text input form (with & without wordbank))
-- [ ] Earned in-app resource for purchasing hints
-- [ ] Replayable randomized challenges (via user &&|| moderator choice)
+### Phase 3: Notes: Ideas & Thoughts (2 days)
+__Objective__: Have the ability to add, edit, save, & delete ideas & thoughts  
+- [ ] forms  
+- [ ] react components  
+
+### Phase 4: Notes: Tags (1 day)
+__Objective__: Have the ability to add, edit, save, & delete tags 
+- [ ] forms  
+- [ ] react components  
+
+### Phase 5: SearchBar (1 day)
+__Objective__: Have the ability to search tags, ideas, & thoughts 
+- [ ] forms  
+- [ ] react components  
+
+### BONUS Phase: Rich Text Editor (3 days)
+__Objective__: enhance the user experience with a rich text editor 
+- [ ] draft.js or something similar 
+- [ ] rich text editor plugins
