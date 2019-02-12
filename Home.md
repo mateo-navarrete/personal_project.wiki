@@ -15,10 +15,10 @@ as well as:
 
 ### MVP Goals
 - [ ] Hosting
-- [ ] New User account, login, and User-demo login
-- [ ] Add, Edit, & Delete Ideas : 💡
-- [ ] Add, Edit, & Delete Thoughts associated with Ideas : 💭
-- [ ] Add, Edit, & Delete Tags associated with Thoughts and Ideas : 🏷
+- [ ] New user account, login, and demo-user login
+- [ ] Add, edit, save, & delete Ideas : 💡
+- [ ] Add, edit, save, & delete Thoughts associated with Ideas : 💭
+- [ ] Add, edit, save, & delete Tags associated with Thoughts and Ideas : 🏷
 - [ ] Search Ideas, Thoughts, & Tags
 - [ ] Visual Feedback & Progress of charMaxLimit when adding|editing Thought
 - [ ] Production README
