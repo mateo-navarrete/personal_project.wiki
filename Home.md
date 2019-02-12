@@ -9,9 +9,11 @@ MyApp is a fullstack web application inspired by [EverNote][evernote].
 The end goal is to leverage React, Redux, Express, Node, & SQL to allow users to save notes with a 280 max char count in order to encourage the sharing of notes while not exceeding known character limits on social sharing platforms (namely Twitter).
 
 Users notes are organized into:  
-💡 (ideas) -> 💭 (thoughts)   
+{ 💡 : ideas } (folders)  
+&&   
+{ 💭 : thoughts } (notes)    
 as well as:  
- 🏷 (tags)   
+{ 🏷 : tags }     
 
 ### MVP Goals
 - [ ] Hosting
