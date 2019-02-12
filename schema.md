@@ -20,8 +20,8 @@ id | integer | PRIMARY SERIAL
 thoughts_name | string | VARCHAR NOT NULL 
 thoughts_body | string | TEXT NOT NULL 
 date_modified | string | VARCHAR 
-user_id | integer | REFERENCE users(id) 
 idea_id | integer | REFERENCE ideas(id) 
+user_id | integer | REFERENCE users(id) 
 
 ## tags
 column | data_type | details
@@ -35,6 +35,4 @@ column | data_type | details
 id | integer | PRIMARY SERIAL
 tag_id | integer | REFERENCE tags(id)
 thought_id | integer | REFERENCE thoughts(id)
-
-
-
+user_id | integer | REFERENCE users(id) 
