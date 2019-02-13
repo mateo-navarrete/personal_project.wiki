@@ -19,7 +19,7 @@ column | data_type | details
 id | integer | PRIMARY SERIAL
 thoughts_name | string | VARCHAR NOT NULL 
 thoughts_body | string | TEXT NOT NULL 
-date_modified | string | VARCHAR 
+date_modified | TIMESTAMP | DEFAULT CURRENT_TIMESTAMP 
 idea_id | integer | REFERENCE ideas(id) 
 user_id | integer | REFERENCE users(id) 
 
