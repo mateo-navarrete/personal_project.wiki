@@ -36,4 +36,4 @@ Routes | details
 ``` /ideas/:id ``` | [ user specific idea view ] 
 ``` /thoughts ``` | [ user thoughts view ] 
 ``` /thoughts/:id ``` | [ user specific thought view ]  
-``` /tags ``` | [ user tags ] 
+``` /tags ``` | [ user tags view ] 
