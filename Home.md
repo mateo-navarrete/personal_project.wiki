@@ -27,8 +27,8 @@ as well as:
 
 ## Design Docs
 _TODO_
-- [ ] [Wireframes][wireframes]
-- [ ] [Component Hierarchy][components]
+- [X] [Wireframes][wireframes]
+- [X] [Component Hierarchy][components]
 - [X] [DB Schema][schema]
 - [X] [API Endpoints & Routes][api]
 - [X] [Sample State][state] 
