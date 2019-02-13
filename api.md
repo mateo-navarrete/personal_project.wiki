@@ -18,22 +18,22 @@ API endpoint | details
 API endpoint | details
 -|-
 ``` POST /api/ideas ``` | [ add new idea ]
-``` GET /api/ideas ``` | [ get ideas ]
+``` GET /api/users/:id/ideas ``` | [ get ideas ]
 ``` PATCH /api/ideas/:id ``` | [ edit idea ]
-``` DELETE /api/ideas/:id ``` | [ delete idea ]
+``` DELETE /api/users/:id/ideas/:id ``` | [ delete idea ]
 
 ### thoughts:
 API endpoint | details
 -|-
 ``` POST /api/thoughts ``` | [ add new thought ]
-``` GET /api/thoughts ``` | [ get thoughts ]
+``` GET /api/ideas/:id/thoughts ``` | [ get thoughts ]
 ``` PATCH /api/thoughts/:id ``` | [ edit thought ]
-``` DELETE /api/thoughts/:id ``` | [ delete thought ]
+``` DELETE /api/ideas/:id/thoughts/:id ``` | [ delete thought ]
 
 ### tags:
 API endpoint | details
 -|-
-``` POST /api/tags ``` | [ add new tag ]
-``` GET /api/tags/:id ``` | [ get tag ]
-``` PATCH /api/tags/:id ``` | [ edit tag ]
-``` DELETE /api/tags/:id ``` | [ delete tag ]
+``` POST /api/thoughts/:id/tags ``` | [ add new tag ]
+``` GET /api/users/:id/tags/:id ``` | [ get tag ]
+``` PATCH /api/thoughts/:id/tags/:id ``` | [ edit tag ]
+``` DELETE /api/thoughts/:id/tags/:id ``` | [ delete tag ]
