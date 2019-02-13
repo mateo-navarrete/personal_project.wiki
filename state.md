@@ -20,7 +20,7 @@
            "date_modified": "1/1/19",
            "id": 98765,
            "idea_id": 12345,
-           "tags" : [ { "tag_id" : 1 }, { "tag_id" : 2 } ],
+           "tag_ids" : [ 1, 2 ],
            "thoughts_name": "My thought",
            "thoughts_body": "280 max count of characters would go here."
     },
@@ -28,7 +28,7 @@
            "date_modified": "1/9/19",
            "id": 87654,
            "idea_id": 12345,
-           "tags" : [ { "tag_id" : 2 }, { "tag_id" : 3 }, { "tag_id" : 4 } ],
+           "tag_ids" : [ 2, 3, 4 ],
            "thoughts_name": "My other thought",
            "thoughts_body": "280 max count of characters would go here."
     },
@@ -36,7 +36,7 @@
            "date_modified": "2/1/19",
            "id": 76543,
            "idea_id": 54321,
-           "tags" : [ { "tag_id" : 1 } ],
+           "tag_ids" : [ 1 ],
            "thoughts_name": "My thought about this",
            "thoughts_body": "280 max count of characters would go here."
     }
