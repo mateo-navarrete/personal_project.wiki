@@ -1,8 +1,8 @@
-# MyAppName
+# ThoughtFull
 
 ## Minimum Viable Product
 
-MyApp is a fullstack web application inspired by [EverNote][evernote].
+ThoughtFull is a fullstack web application inspired by [EverNote][evernote].
 
 [evernote]:https://evernote.com/
 
